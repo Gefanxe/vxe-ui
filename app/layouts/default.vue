@@ -34,6 +34,7 @@ const menuOptions = ref([
   { name: '/', title: '首頁', icon: 'vxe-icon-home' },
   { name: '/dashboard', title: '儀表板', icon: 'vxe-icon-chart-line' },
   { name: '/form-demo', title: '表單展示', icon: 'vxe-icon-edit' },
+  { name: '/query-demo', title: '查詢展示', icon: 'vxe-icon-search' },
   { name: '/users', title: '用戶管理', icon: 'vxe-icon-user' },
   {
     name: 'reports',
