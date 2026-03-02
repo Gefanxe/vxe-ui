@@ -1,0 +1,535 @@
+/* Common Theme Variables Generator */
+/* Theme: Blue (企業藍) */
+html[data-vxe-ui-theme="theme-blue"] {
+  /*font color*/
+  --vxe-ui-font-color: #606266;
+  --vxe-ui-font-tinge-color: #d4d5d7;
+  --vxe-ui-font-lighten-color: #797b80;
+  --vxe-ui-font-darken-color: #47494c;
+  --vxe-ui-font-disabled-color: #bfbfbf;
+
+  /*font status color*/
+  --vxe-ui-font-primary-color: #1677ff;
+  --vxe-ui-font-primary-hover-color: #f5f7fa;
+  --vxe-ui-font-primary-tinge-color: #e6f7ff;
+  --vxe-ui-font-primary-lighten-color: #69b1ff;
+  --vxe-ui-font-primary-darken-color: #0958d9;
+  --vxe-ui-font-primary-disabled-color: #bae0ff;
+
+  --vxe-ui-brand-color: #1677ff;
+  --vxe-ui-brand-lighten-color: #69b1ff;
+  --vxe-ui-brand-darken-color: #0958d9;
+
+  --vxe-ui-status-success-color: #67c23a;
+  --vxe-ui-status-info-color: #909399;
+  --vxe-ui-status-warning-color: #e6a23c;
+  --vxe-ui-status-danger-color: #f56c6c;
+  --vxe-ui-status-error-color: #f56c6c;
+
+  --vxe-ui-status-success-tinge-color: #eef8e9;
+  --vxe-ui-status-info-tinge-color: #f5f5f6;
+  --vxe-ui-status-warning-tinge-color: #fcf4e8;
+  --vxe-ui-status-error-tinge-color: #fef2f2;
+  --vxe-ui-status-danger-tinge-color: var(--vxe-ui-status-error-tinge-color);
+
+  --vxe-ui-status-success-lighten-color: #85cf60;
+  --vxe-ui-status-info-lighten-color: #abadb1;
+  --vxe-ui-status-warning-lighten-color: #ecb869;
+  --vxe-ui-status-error-lighten-color: #f89c9c;
+  --vxe-ui-status-danger-lighten-color: var(--vxe-ui-status-error-lighten-color);
+
+  --vxe-ui-status-success-darken-color: #529b2e;
+  --vxe-ui-status-info-darken-color: #767980;
+  --vxe-ui-status-warning-darken-color: #d48a1b;
+  --vxe-ui-status-error-darken-color: #f56c6c;
+  --vxe-ui-status-danger-darken-color: var(--vxe-ui-status-error-darken-color);
+
+  --vxe-ui-status-success-disabled-color: #a3db87;
+  --vxe-ui-status-info-disabled-color: #c5c7ca;
+  --vxe-ui-status-warning-disabled-color: #f2cd96;
+  --vxe-ui-status-error-disabled-color: #f5a8a8;
+  --vxe-ui-status-danger-disabled-color: var(--vxe-ui-status-error-disabled-color);
+
+  /*base*/
+  --vxe-ui-base-popup-border-color: #dadce0;
+  --vxe-ui-base-popup-box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.16);
+  --vxe-ui-base-drag-background-color: #dde9fd;
+  --vxe-ui-base-active-background-color: #e6f4ff;
+  --vxe-ui-base-hover-background-color: rgba(0, 0, 0, 0.1);
+
+  /*layout*/
+  --vxe-ui-layout-background-color: #ffffff;
+
+  /*input*/
+  --vxe-ui-input-border-color: #dcdfe6;
+  --vxe-ui-input-placeholder-color: #c0c4cc;
+  --vxe-ui-input-disabled-background-color: #f3f3f3;
+
+  /*modal*/
+  --vxe-ui-modal-header-background-color: #f8f8f8;
+
+  /*tabs*/
+  --vxe-ui-tabs-card-header-background-color: #f5f7fa;
+  --vxe-ui-tabs-close-hover-background-color: rgba(0, 0, 0, 0.1);
+  --vxe-ui-tabs-bar-scrolling-box-shadow-color: rgba(0, 0, 0, 0.12);
+
+  /*menu*/
+  --vxe-ui-menu-item-hover-color: var(--vxe-ui-font-primary-color);
+  --vxe-ui-menu-collapse-wrapper-box-shadow: var(--vxe-ui-base-popup-box-shadow);
+
+  /*loading*/
+  --vxe-ui-loading-background-color: rgba(255, 255, 255, 0.5);
+   
+  /*form*/
+  --vxe-ui-form-title-background-color: #f8f8f9;
+  --vxe-ui-form-border-color: #e8eaec;
+
+  /*form-design*/
+  --vxe-ui-form-design-widget-hover-background-color: var(--vxe-ui-base-hover-background-color);
+  --vxe-ui-form-design-sub-widget-hover-background-color: rgba(0, 0, 0, 0.05);
+
+  /*list-design*/
+  --vxe-ui-list-design-table-border-color: #e8eaec;
+  --vxe-ui-list-design-table-header-background-color: #f8f8f9;
+
+  /*switch*/
+  --vxe-ui-switch-close-background-color: rgba(0,0,0,0.35);
+
+  /*upload*/
+  --vxe-ui-upload-drag-over-background-color: rgba(255,255,200,0.8);
+
+  /*tree*/
+  --vxe-ui-tree-node-hover-background-color: #e6f7ff;
+  --vxe-ui-tree-node-radio-checked-background-color: #fff3e0;
+  --vxe-ui-tree-node-hover-radio-checked-background-color: #ffebbc;
+  --vxe-ui-tree-node-checkbox-checked-background-color: #fff3e0;
+  --vxe-ui-tree-node-hover-checkbox-checked-background-color: #ffebbc;
+  --vxe-ui-tree-node-current-background-color: #e6f7ff;
+  --vxe-ui-tree-node-hover-current-background-color: #bae0ff;
+  --vxe-ui-tree-drag-over-background-color: rgba(255,255,200,0.3);
+
+  /*rate*/
+  --vxe-ui-rate-item-color: #f7ba2a;
+
+  /*split*/
+  --vxe-ui-splitter-handle-button-background-color: #8b8b8b;
+  --vxe-ui-splitter-handle-bar-background-color: #e2e2e3;
+  --vxe-ui-splitter-handle-bar-hover-background-color: #d8d8d8;
+
+  /*custom layout overrides for feeling*/
+  --custom-header-bg: #1677ff;
+  --custom-header-text: #ffffff;
+  --custom-aside-bg: #f0f7ff;
+  --custom-body-bg: #e6f4ff;
+  --custom-border-color: #91caff;
+}
+
+/* Theme: Green (自然綠) */
+html[data-vxe-ui-theme="theme-green"] {
+  /*font color*/
+  --vxe-ui-font-color: #606266;
+  --vxe-ui-font-tinge-color: #d4d5d7;
+  --vxe-ui-font-lighten-color: #797b80;
+  --vxe-ui-font-darken-color: #47494c;
+  --vxe-ui-font-disabled-color: #bfbfbf;
+
+  /*font status color*/
+  --vxe-ui-font-primary-color: #52c41a;
+  --vxe-ui-font-primary-hover-color: #f5f7fa;
+  --vxe-ui-font-primary-tinge-color: #f6ffed;
+  --vxe-ui-font-primary-lighten-color: #95de64;
+  --vxe-ui-font-primary-darken-color: #389e0d;
+  --vxe-ui-font-primary-disabled-color: #d9f7be;
+
+  --vxe-ui-brand-color: #52c41a;
+  --vxe-ui-brand-lighten-color: #95de64;
+  --vxe-ui-brand-darken-color: #389e0d;
+
+  --vxe-ui-status-success-color: #67c23a;
+  --vxe-ui-status-info-color: #909399;
+  --vxe-ui-status-warning-color: #e6a23c;
+  --vxe-ui-status-danger-color: #f56c6c;
+  --vxe-ui-status-error-color: #f56c6c;
+
+  --vxe-ui-status-success-tinge-color: #eef8e9;
+  --vxe-ui-status-info-tinge-color: #f5f5f6;
+  --vxe-ui-status-warning-tinge-color: #fcf4e8;
+  --vxe-ui-status-error-tinge-color: #fef2f2;
+  --vxe-ui-status-danger-tinge-color: var(--vxe-ui-status-error-tinge-color);
+
+  --vxe-ui-status-success-lighten-color: #85cf60;
+  --vxe-ui-status-info-lighten-color: #abadb1;
+  --vxe-ui-status-warning-lighten-color: #ecb869;
+  --vxe-ui-status-error-lighten-color: #f89c9c;
+  --vxe-ui-status-danger-lighten-color: var(--vxe-ui-status-error-lighten-color);
+
+  --vxe-ui-status-success-darken-color: #529b2e;
+  --vxe-ui-status-info-darken-color: #767980;
+  --vxe-ui-status-warning-darken-color: #d48a1b;
+  --vxe-ui-status-error-darken-color: #f56c6c;
+  --vxe-ui-status-danger-darken-color: var(--vxe-ui-status-error-darken-color);
+
+  --vxe-ui-status-success-disabled-color: #a3db87;
+  --vxe-ui-status-info-disabled-color: #c5c7ca;
+  --vxe-ui-status-warning-disabled-color: #f2cd96;
+  --vxe-ui-status-error-disabled-color: #f5a8a8;
+  --vxe-ui-status-danger-disabled-color: var(--vxe-ui-status-error-disabled-color);
+
+  /*base*/
+  --vxe-ui-base-popup-border-color: #dadce0;
+  --vxe-ui-base-popup-box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.16);
+  --vxe-ui-base-drag-background-color: #dde9fd;
+  --vxe-ui-base-active-background-color: #f6ffed;
+  --vxe-ui-base-hover-background-color: rgba(0, 0, 0, 0.1);
+
+  /*layout*/
+  --vxe-ui-layout-background-color: #ffffff;
+
+  /*input*/
+  --vxe-ui-input-border-color: #dcdfe6;
+  --vxe-ui-input-placeholder-color: #c0c4cc;
+  --vxe-ui-input-disabled-background-color: #f3f3f3;
+
+  /*modal*/
+  --vxe-ui-modal-header-background-color: #f8f8f8;
+
+  /*tabs*/
+  --vxe-ui-tabs-card-header-background-color: #f5f7fa;
+  --vxe-ui-tabs-close-hover-background-color: rgba(0, 0, 0, 0.1);
+  --vxe-ui-tabs-bar-scrolling-box-shadow-color: rgba(0, 0, 0, 0.12);
+
+  /*menu*/
+  --vxe-ui-menu-item-hover-color: var(--vxe-ui-font-primary-color);
+  --vxe-ui-menu-collapse-wrapper-box-shadow: var(--vxe-ui-base-popup-box-shadow);
+
+  /*loading*/
+  --vxe-ui-loading-background-color: rgba(255, 255, 255, 0.5);
+   
+  /*form*/
+  --vxe-ui-form-title-background-color: #f8f8f9;
+  --vxe-ui-form-border-color: #e8eaec;
+
+  /*form-design*/
+  --vxe-ui-form-design-widget-hover-background-color: var(--vxe-ui-base-hover-background-color);
+  --vxe-ui-form-design-sub-widget-hover-background-color: rgba(0, 0, 0, 0.05);
+
+  /*list-design*/
+  --vxe-ui-list-design-table-border-color: #e8eaec;
+  --vxe-ui-list-design-table-header-background-color: #f8f8f9;
+
+  /*switch*/
+  --vxe-ui-switch-close-background-color: rgba(0,0,0,0.35);
+
+  /*upload*/
+  --vxe-ui-upload-drag-over-background-color: rgba(255,255,200,0.8);
+
+  /*tree*/
+  --vxe-ui-tree-node-hover-background-color: #f6ffed;
+  --vxe-ui-tree-node-radio-checked-background-color: #fff3e0;
+  --vxe-ui-tree-node-hover-radio-checked-background-color: #ffebbc;
+  --vxe-ui-tree-node-checkbox-checked-background-color: #fff3e0;
+  --vxe-ui-tree-node-hover-checkbox-checked-background-color: #ffebbc;
+  --vxe-ui-tree-node-current-background-color: #f6ffed;
+  --vxe-ui-tree-node-hover-current-background-color: #d9f7be;
+  --vxe-ui-tree-drag-over-background-color: rgba(255,255,200,0.3);
+
+  /*rate*/
+  --vxe-ui-rate-item-color: #f7ba2a;
+
+  /*split*/
+  --vxe-ui-splitter-handle-button-background-color: #8b8b8b;
+  --vxe-ui-splitter-handle-bar-background-color: #e2e2e3;
+  --vxe-ui-splitter-handle-bar-hover-background-color: #d8d8d8;
+
+  /*custom layout overrides for feeling*/
+  --custom-header-bg: #52c41a;
+  --custom-header-text: #ffffff;
+  --custom-aside-bg: #f6ffed;
+  --custom-body-bg: #eef7e6;
+  --custom-border-color: #b7eb8f;
+}
+
+/* Theme: Purple (優雅紫) */
+html[data-vxe-ui-theme="theme-purple"] {
+  /*font color*/
+  --vxe-ui-font-color: #606266;
+  --vxe-ui-font-tinge-color: #d4d5d7;
+  --vxe-ui-font-lighten-color: #797b80;
+  --vxe-ui-font-darken-color: #47494c;
+  --vxe-ui-font-disabled-color: #bfbfbf;
+
+  /*font status color*/
+  --vxe-ui-font-primary-color: #722ed1;
+  --vxe-ui-font-primary-hover-color: #f5f7fa;
+  --vxe-ui-font-primary-tinge-color: #f9f0ff;
+  --vxe-ui-font-primary-lighten-color: #b37feb;
+  --vxe-ui-font-primary-darken-color: #531dab;
+  --vxe-ui-font-primary-disabled-color: #efdbff;
+
+  --vxe-ui-brand-color: #722ed1;
+  --vxe-ui-brand-lighten-color: #b37feb;
+  --vxe-ui-brand-darken-color: #531dab;
+
+  --vxe-ui-status-success-color: #67c23a;
+  --vxe-ui-status-info-color: #909399;
+  --vxe-ui-status-warning-color: #e6a23c;
+  --vxe-ui-status-danger-color: #f56c6c;
+  --vxe-ui-status-error-color: #f56c6c;
+
+  --vxe-ui-status-success-tinge-color: #eef8e9;
+  --vxe-ui-status-info-tinge-color: #f5f5f6;
+  --vxe-ui-status-warning-tinge-color: #fcf4e8;
+  --vxe-ui-status-error-tinge-color: #fef2f2;
+  --vxe-ui-status-danger-tinge-color: var(--vxe-ui-status-error-tinge-color);
+
+  --vxe-ui-status-success-lighten-color: #85cf60;
+  --vxe-ui-status-info-lighten-color: #abadb1;
+  --vxe-ui-status-warning-lighten-color: #ecb869;
+  --vxe-ui-status-error-lighten-color: #f89c9c;
+  --vxe-ui-status-danger-lighten-color: var(--vxe-ui-status-error-lighten-color);
+
+  --vxe-ui-status-success-darken-color: #529b2e;
+  --vxe-ui-status-info-darken-color: #767980;
+  --vxe-ui-status-warning-darken-color: #d48a1b;
+  --vxe-ui-status-error-darken-color: #f56c6c;
+  --vxe-ui-status-danger-darken-color: var(--vxe-ui-status-error-darken-color);
+
+  --vxe-ui-status-success-disabled-color: #a3db87;
+  --vxe-ui-status-info-disabled-color: #c5c7ca;
+  --vxe-ui-status-warning-disabled-color: #f2cd96;
+  --vxe-ui-status-error-disabled-color: #f5a8a8;
+  --vxe-ui-status-danger-disabled-color: var(--vxe-ui-status-error-disabled-color);
+
+  /*base*/
+  --vxe-ui-base-popup-border-color: #dadce0;
+  --vxe-ui-base-popup-box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.16);
+  --vxe-ui-base-drag-background-color: #dde9fd;
+  --vxe-ui-base-active-background-color: #f9f0ff;
+  --vxe-ui-base-hover-background-color: rgba(0, 0, 0, 0.1);
+
+  /*layout*/
+  --vxe-ui-layout-background-color: #ffffff;
+
+  /*input*/
+  --vxe-ui-input-border-color: #dcdfe6;
+  --vxe-ui-input-placeholder-color: #c0c4cc;
+  --vxe-ui-input-disabled-background-color: #f3f3f3;
+
+  /*modal*/
+  --vxe-ui-modal-header-background-color: #f8f8f8;
+
+  /*tabs*/
+  --vxe-ui-tabs-card-header-background-color: #f5f7fa;
+  --vxe-ui-tabs-close-hover-background-color: rgba(0, 0, 0, 0.1);
+  --vxe-ui-tabs-bar-scrolling-box-shadow-color: rgba(0, 0, 0, 0.12);
+
+  /*menu*/
+  --vxe-ui-menu-item-hover-color: var(--vxe-ui-font-primary-color);
+  --vxe-ui-menu-collapse-wrapper-box-shadow: var(--vxe-ui-base-popup-box-shadow);
+
+  /*loading*/
+  --vxe-ui-loading-background-color: rgba(255, 255, 255, 0.5);
+   
+  /*form*/
+  --vxe-ui-form-title-background-color: #f8f8f9;
+  --vxe-ui-form-border-color: #e8eaec;
+
+  /*form-design*/
+  --vxe-ui-form-design-widget-hover-background-color: var(--vxe-ui-base-hover-background-color);
+  --vxe-ui-form-design-sub-widget-hover-background-color: rgba(0, 0, 0, 0.05);
+
+  /*list-design*/
+  --vxe-ui-list-design-table-border-color: #e8eaec;
+  --vxe-ui-list-design-table-header-background-color: #f8f8f9;
+
+  /*switch*/
+  --vxe-ui-switch-close-background-color: rgba(0,0,0,0.35);
+
+  /*upload*/
+  --vxe-ui-upload-drag-over-background-color: rgba(255,255,200,0.8);
+
+  /*tree*/
+  --vxe-ui-tree-node-hover-background-color: #f9f0ff;
+  --vxe-ui-tree-node-radio-checked-background-color: #fff3e0;
+  --vxe-ui-tree-node-hover-radio-checked-background-color: #ffebbc;
+  --vxe-ui-tree-node-checkbox-checked-background-color: #fff3e0;
+  --vxe-ui-tree-node-hover-checkbox-checked-background-color: #ffebbc;
+  --vxe-ui-tree-node-current-background-color: #f9f0ff;
+  --vxe-ui-tree-node-hover-current-background-color: #efdbff;
+  --vxe-ui-tree-drag-over-background-color: rgba(255,255,200,0.3);
+
+  /*rate*/
+  --vxe-ui-rate-item-color: #f7ba2a;
+
+  /*split*/
+  --vxe-ui-splitter-handle-button-background-color: #8b8b8b;
+  --vxe-ui-splitter-handle-bar-background-color: #e2e2e3;
+  --vxe-ui-splitter-handle-bar-hover-background-color: #d8d8d8;
+
+  /*custom layout overrides for feeling*/
+  --custom-header-bg: #722ed1;
+  --custom-header-text: #ffffff;
+  --custom-aside-bg: #f9f0ff;
+  --custom-body-bg: #f3e8f7;
+}
+
+/* Theme: Cathay (國泰證券風 - 現代專業且容易聚焦) */
+html[data-vxe-ui-theme="theme-cathay"] {
+  /*font color - 專業深黑灰，避免純黑帶來的對比疲勞*/
+  --vxe-ui-font-color: #333333;
+  --vxe-ui-font-tinge-color: #e5e5e5;
+  --vxe-ui-font-lighten-color: #8c8c8c;
+  --vxe-ui-font-darken-color: #1a1a1a;
+  --vxe-ui-font-disabled-color: #bfbfbf;
+
+  /*font status color - 國泰標誌深綠色 #05994d 作為視覺引導*/
+  --vxe-ui-font-primary-color: #05994d;
+  --vxe-ui-font-primary-hover-color: #e6f7eb;
+  --vxe-ui-font-primary-tinge-color: #ccebd7;
+  --vxe-ui-font-primary-lighten-color: #3ab23e;
+  --vxe-ui-font-primary-darken-color: #036b36;
+  --vxe-ui-font-primary-disabled-color: #8cdba2;
+
+  --vxe-ui-brand-color: #05994d;
+  --vxe-ui-brand-lighten-color: #3ab23e;
+  --vxe-ui-brand-darken-color: #036b36;
+
+  --vxe-ui-status-success-color: #3ab23e;
+  --vxe-ui-status-info-color: #909399;
+  --vxe-ui-status-warning-color: #faad14;
+  --vxe-ui-status-danger-color: #ff4d4f;
+  --vxe-ui-status-error-color: #ff4d4f;
+
+  --vxe-ui-status-success-tinge-color: #f6ffed;
+  --vxe-ui-status-info-tinge-color: #f5f5f6;
+  --vxe-ui-status-warning-tinge-color: #fffbe6;
+  --vxe-ui-status-error-tinge-color: #fff2f0;
+  --vxe-ui-status-danger-tinge-color: var(--vxe-ui-status-error-tinge-color);
+
+  --vxe-ui-status-success-lighten-color: #8cdba2;
+  --vxe-ui-status-info-lighten-color: #abadb1;
+  --vxe-ui-status-warning-lighten-color: #ffd666;
+  --vxe-ui-status-error-lighten-color: #ff7875;
+  --vxe-ui-status-danger-lighten-color: var(--vxe-ui-status-error-lighten-color);
+
+  --vxe-ui-status-success-darken-color: #036b36;
+  --vxe-ui-status-info-darken-color: #767980;
+  --vxe-ui-status-warning-darken-color: #d48806;
+  --vxe-ui-status-error-darken-color: #cf1322;
+  --vxe-ui-status-danger-darken-color: var(--vxe-ui-status-error-darken-color);
+
+  --vxe-ui-status-success-disabled-color: #ccebd7;
+  --vxe-ui-status-info-disabled-color: #c5c7ca;
+  --vxe-ui-status-warning-disabled-color: #ffe58f;
+  --vxe-ui-status-error-disabled-color: #ffa39e;
+  --vxe-ui-status-danger-disabled-color: var(--vxe-ui-status-error-disabled-color);
+
+  /*base*/
+  --vxe-ui-base-popup-border-color: #d9d9d9;
+  --vxe-ui-base-popup-box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.16);
+  --vxe-ui-base-drag-background-color: #e6f7eb;
+  --vxe-ui-base-active-background-color: #f0fdf4;
+  --vxe-ui-base-hover-background-color: rgba(5, 153, 77, 0.08); 
+
+  /*layout*/
+  --vxe-ui-layout-background-color: #ffffff; /* 內容區保持白底確保表格與表單乾淨 */
+
+  /*input - 顏色再加深，使輸入框與周圍稍微有層次*/
+  --vxe-ui-input-border-color: #cbd5e1;
+  --vxe-ui-input-placeholder-color: #94a3b8;
+  --vxe-ui-input-disabled-background-color: #f1f5f9;
+
+  /*modal*/
+  --vxe-ui-modal-header-background-color: #f8fafc;
+
+  /*tabs*/
+  --vxe-ui-tabs-card-header-background-color: #e2e8f0;
+  --vxe-ui-tabs-close-hover-background-color: rgba(0, 0, 0, 0.1);
+  --vxe-ui-tabs-bar-scrolling-box-shadow-color: rgba(0, 0, 0, 0.12);
+
+  /*menu*/
+  --vxe-ui-menu-item-hover-color: var(--vxe-ui-font-primary-color);
+  --vxe-ui-menu-collapse-wrapper-box-shadow: var(--vxe-ui-base-popup-box-shadow);
+
+  /*loading*/
+  --vxe-ui-loading-background-color: rgba(255, 255, 255, 0.8);
+   
+  /*form*/
+  --vxe-ui-form-title-background-color: #f8fafc;
+  --vxe-ui-form-border-color: #e2e8f0;
+
+  /*form-design*/
+  --vxe-ui-form-design-widget-hover-background-color: var(--vxe-ui-base-hover-background-color);
+  --vxe-ui-form-design-sub-widget-hover-background-color: rgba(0, 0, 0, 0.05);
+
+  /*list-design*/
+  --vxe-ui-list-design-table-border-color: #e2e8f0;
+  --vxe-ui-list-design-table-header-background-color: #f8fafc;
+
+  /*switch*/
+  --vxe-ui-switch-close-background-color: rgba(0,0,0,0.35);
+
+  /*upload*/
+  --vxe-ui-upload-drag-over-background-color: rgba(5, 153, 77, 0.15);
+
+  /*tree*/
+  --vxe-ui-tree-node-hover-background-color: #f0fdf4;
+  --vxe-ui-tree-node-radio-checked-background-color: #e6f7eb;
+  --vxe-ui-tree-node-hover-radio-checked-background-color: #ccebd7;
+  --vxe-ui-tree-node-checkbox-checked-background-color: #e6f7eb;
+  --vxe-ui-tree-node-hover-checkbox-checked-background-color: #ccebd7;
+  --vxe-ui-tree-node-current-background-color: #f0fdf4;
+  --vxe-ui-tree-node-hover-current-background-color: #e6f7eb;
+  --vxe-ui-tree-drag-over-background-color: rgba(5, 153, 77, 0.15);
+
+  /*rate*/
+  --vxe-ui-rate-item-color: #fbbf24;
+
+  /*split*/
+  --vxe-ui-splitter-handle-button-background-color: #8b8b8b;
+  --vxe-ui-splitter-handle-bar-background-color: #e2e2e3;
+  --vxe-ui-splitter-handle-bar-hover-background-color: #d8d8d8;
+
+  /*custom layout overrides for feeling*/
+  --custom-header-bg: #05994d;
+  --custom-header-text: #ffffff;
+  --custom-aside-bg: #1f2937; /* 深灰藍色側欄，與淺灰色 body 產生明顯段落區隔 */
+  --custom-body-bg: #e5e7eb; /* 加深底灰，確保純白的卡片與表單能「浮」出來 */
+  --custom-border-color: #d1d5db;
+}
+
+/* 深色側邊欄需要強制覆蓋字體顏色，避免字體看不見 */
+html[data-vxe-ui-theme="theme-cathay"] .custom-aside {
+  --vxe-ui-font-color: #d1d5db;
+  --vxe-ui-menu-item-hover-color: #ffffff;
+  --vxe-ui-font-primary-color: #ffffff;
+  --vxe-ui-font-primary-tinge-color: #05994d;
+  --vxe-ui-base-active-background-color: #05994d;
+  --vxe-ui-base-hover-background-color: rgba(255, 255, 255, 0.1);
+  --custom-border-color: #374151; /* 側邊欄專屬深色邊框 */
+}
+
+/* 強制聚焦 (Focus) 增強 CSS，解決表格/表單打單聚焦不明顯的問題 */
+html[data-vxe-ui-theme="theme-cathay"] .vxe-input--inner:focus,
+html[data-vxe-ui-theme="theme-cathay"] .vxe-textarea--inner:focus,
+html[data-vxe-ui-theme="theme-cathay"] .vxe-select--inner:focus,
+html[data-vxe-ui-theme="theme-cathay"] .vxe-input.is--focus .vxe-input--inner,
+html[data-vxe-ui-theme="theme-cathay"] .vxe-input.is--active .vxe-input--inner,
+html[data-vxe-ui-theme="theme-cathay"] .vxe-textarea.is--active .vxe-textarea--inner,
+html[data-vxe-ui-theme="theme-cathay"] .vxe-select.is--active .vxe-input--inner {
+  border-color: #05994d !important;
+  border-width: 2px !important;
+  box-shadow: 0 0 0 4px rgba(5, 153, 77, 0.4) !important;
+  background-color: #e6f7eb !important;
+  color: #000000 !important;
+  font-weight: 500 !important;
+}
+
+/* Theme: Dark (暗黑) 專屬版面覆寫 */
+html[data-vxe-ui-theme="dark"] {
+  --custom-header-bg: #1f1f1f;
+  --custom-header-text: #e0e0e0;
+  --custom-aside-bg: #1f1f1f;
+  --custom-body-bg: #141414;
+  --custom-border-color: #333333;
+}

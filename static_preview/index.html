@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antigravity 企業系統</title>
+  
+  <!-- Tailwind CSS (CDN) - loads BEFORE Vxe so Vxe styles take precedence -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Vue 3 -->
+  <script src="https://unpkg.com/vue@3.5.28/dist/vue.global.js"></script>
+  
+  <!-- XE Utils (Required by Vxe) -->
+  <script src="https://unpkg.com/xe-utils"></script>
+  
+  <!-- Vxe UI Style (loaded AFTER Tailwind to correctly override preflight) -->
+  <link rel="stylesheet" href="https://unpkg.com/vxe-pc-ui@4.12.36/lib/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/vxe-table@4.17.48/lib/style.css">
+  <link rel="stylesheet" href="./vxe-themes.css">
+  
+  <!-- Vxe UI Script -->
+  <script src="https://unpkg.com/vxe-pc-ui@4.12.36"></script>
+  <script src="https://unpkg.com/vxe-pc-ui@4.12.36/lib/language/zh-CHT.umd.js"></script>
+  <script src="https://unpkg.com/vxe-pc-ui@4.12.36/lib/language/zh-TW.umd.js"></script>
+  <script src="https://unpkg.com/vxe-table@4.17.48"></script>
+  
+  <!-- vue3-sfc-loader -->
+  <script src="https://cdn.jsdelivr.net/npm/vue3-sfc-loader/dist/vue3-sfc-loader.js"></script>
+
+  <style>
+    /* Mirror main.scss: font-family override */
+    :root {
+      --vxe-ui-font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    /* Mirror main.scss: html/body height reset */
+    html, body, #app {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      overflow: hidden;
+      background-color: #f5f7fa;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">加載中...</div>
+  <script>
+    const options = {
+      moduleCache: {
+        vue: Vue,
+        'vxe-pc-ui': window.VxeUI || window.VXETable
+      },
+      async getFile(url) {
+        const res = await fetch(url);
+        if (!res.ok) throw Object.assign(new Error(res.statusText + ' ' + url), { res });
+        return {
+          getContentData: asBinary => asBinary ? res.arrayBuffer() : res.text(),
+        }
+      },
+      addStyle(textContent) {
+        const style = Object.assign(document.createElement('style'), { textContent });
+        const ref = document.head.getElementsByTagName('style')[0] || null;
+        document.head.insertBefore(style, ref);
+      }
+    };
+
+    // 將 options 暴露給全域，以便在組件中動態加載其他組件
+    window.sfcOptions = options;
+
+    const { loadModule } = window['vue3-sfc-loader'];
+
+    const app = Vue.createApp({
+      components: {
+        'App': Vue.defineAsyncComponent(() => loadModule('./App.vue', options))
+      },
+      template: '<App></App>'
+    });
+
+    // 註冊繁體中文語系 (SFC 無編譯版手動切換語系)
+    const zhTWLang = window['vxe-language.zh-TW']?.default || window['vxe-language.zh-TW'];
+    if (window.VxeUI && zhTWLang) {
+      window.VxeUI.setI18n('zh-TW', zhTWLang);
+      window.VxeUI.setLanguage('zh-TW');
+    } else if (window.VXETable && zhTWLang) {
+      window.VXETable.setI18n('zh-TW', zhTWLang);
+      window.VXETable.setLanguage('zh-TW');
+    }
+
+    // 註冊 Vxe UI 與 VXE Table
+    if (window.VxeUI) {
+      app.use(window.VxeUI);
+    }
+    if (window.VXETable) {
+      app.use(window.VXETable);
+    }
+    
+    // 掛載
+    app.mount('#app');
+  </script>
+</body>
+</html>
