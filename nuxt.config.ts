@@ -14,7 +14,7 @@ export default defineNuxtConfig({
   devtools: { enabled: false },
   vite: {
     optimizeDeps: {
-      include: ['vxe-pc-ui', 'vxe-table']
+      include: ['vxe-pc-ui', 'vxe-table', 'vxe-pc-ui/lib/language/zh-TW']
     }
   }
 });
