@@ -1,0 +1,13 @@
+@use './vxe-themes.scss';
+
+// Vxe UI Variables override can go here
+:root {
+  --vxe-ui-font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+// Custom styles
+html, body, #__nuxt {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
