@@ -21,7 +21,8 @@ const themeOptions = ref([
   { value: 'dark', label: '暗黑 (Dark)' },
   { value: 'theme-blue', label: '企業藍 (Blue)' },
   { value: 'theme-green', label: '自然綠 (Green)' },
-  { value: 'theme-purple', label: '優雅紫 (Purple)' }
+  { value: 'theme-purple', label: '優雅紫 (Purple)' },
+  { value: 'theme-cathay', label: '國泰風 (Cathay)' }
 ]);
 
 function changeTheme(params: any) {
