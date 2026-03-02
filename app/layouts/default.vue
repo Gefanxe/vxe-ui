@@ -19,9 +19,6 @@ const currentTheme = ref('light');
 const themeOptions = ref([
   { value: 'light', label: '預設 (Light)' },
   { value: 'dark', label: '暗黑 (Dark)' },
-  { value: 'theme-blue', label: '企業藍 (Blue)' },
-  { value: 'theme-green', label: '自然綠 (Green)' },
-  { value: 'theme-purple', label: '優雅紫 (Purple)' },
   { value: 'theme-cathay', label: '國泰風 (Cathay)' }
 ]);
 
@@ -33,20 +30,8 @@ function changeTheme(params: any) {
 
 const menuOptions = ref([
   { name: '/', title: '首頁', icon: 'vxe-icon-home' },
-  { name: '/dashboard', title: '儀表板', icon: 'vxe-icon-chart-line' },
   { name: '/form-demo', title: '表單展示', icon: 'vxe-icon-edit' },
-  { name: '/query-demo', title: '查詢展示', icon: 'vxe-icon-search' },
-  { name: '/users', title: '用戶管理', icon: 'vxe-icon-user' },
-  {
-    name: 'reports',
-    title: '報表管理',
-    icon: 'vxe-icon-chart-bar',
-    children: [
-      { name: '/reports/sales', title: '銷售報表' },
-      { name: '/reports/performance', title: '績效報表' }
-    ]
-  },
-  { name: '/settings', title: '系統設置', icon: 'vxe-icon-setting' }
+  { name: '/query-demo', title: '查詢展示', icon: 'vxe-icon-search' }
 ]);
 
 function handleMenuClick(params: any) {

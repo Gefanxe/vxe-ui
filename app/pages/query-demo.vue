@@ -268,4 +268,57 @@ useHead({
 :deep(.vxe-form--item) {
   margin-bottom: 0;
 }
+
+/* ========== 表格表頭樣式強化 ========== */
+:deep(.vxe-table) {
+  /* 表頭區域 */
+  .vxe-table--header-wrapper {
+    background-color: var(--vxe-ui-table-header-background-color) !important;
+  }
+
+  /* 表頭儲存格 */
+  .vxe-header--column {
+    font-weight: 700;
+    font-size: 0.92em;
+    letter-spacing: 0.03em;
+    color: var(--vxe-ui-table-header-font-color, var(--vxe-ui-font-darken-color));
+    text-transform: none;
+
+    /* 表頭底部強化分隔線 (用 box-shadow 疊加，不影響 border 佈局) */
+    box-shadow: inset 0 -2px 0 0 var(--vxe-ui-font-primary-color, var(--vxe-ui-brand-color));
+
+    /* 表頭 cell 內容區對齊微調 */
+    .vxe-cell {
+      padding-top: 0.4em;
+      padding-bottom: 0.4em;
+    }
+  }
+
+  /* 排序欄位 hover 效果 */
+  .vxe-header--column.is--sortable:hover {
+    background-color: var(--vxe-ui-table-row-hover-background-color, rgba(0, 0, 0, 0.04)) !important;
+    transition: background-color 0.2s ease;
+  }
+
+  /* 排序圖示配色 */
+  .vxe-header--column .vxe-cell--sort-btn {
+    color: var(--vxe-ui-font-lighten-color);
+    transition: color 0.2s ease;
+
+    &.is--active {
+      color: var(--vxe-ui-font-primary-color);
+    }
+  }
+
+  /* 資料行 hover 效果強化 */
+  .vxe-body--row.row--hover {
+    background-color: var(--vxe-ui-table-row-hover-background-color, rgba(0, 0, 0, 0.04)) !important;
+    transition: background-color 0.15s ease;
+  }
+
+  /* 斑馬紋列強化 */
+  .vxe-body--row.row--stripe {
+    background-color: var(--vxe-ui-table-row-striped-background-color, rgba(0, 0, 0, 0.02));
+  }
+}
 </style>
