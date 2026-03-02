@@ -48,18 +48,18 @@ definePageMeta({
     <vxe-card title="系統佈告" shadow>
       <template #default>
         <div class="p-4 space-y-4">
-          <div class="flex items-start gap-3 p-3 bg-blue-50 dark:bg-blue-900/20 border border-blue-100 dark:border-blue-800 rounded">
-            <i class="vxe-icon-info-circle text-blue-500 mt-1" />
+          <div class="flex items-start gap-3 p-3 border rounded" style="background-color: var(--vxe-ui-font-primary-tinge-color); border-color: var(--vxe-ui-font-primary-lighten-color);">
+            <i class="vxe-icon-info-circle mt-1 text-lg" style="color: var(--vxe-ui-font-primary-color);" />
             <div>
-              <p class="font-medium text-blue-900 dark:text-blue-100">系統升級通知</p>
-              <p class="text-sm text-blue-800/80 dark:text-blue-200/80">核心引擎已更新至 Nuxt 4，效能顯著提升。</p>
+              <p class="font-bold" style="color: var(--vxe-ui-font-primary-color);">系統升級通知</p>
+              <p class="text-sm mt-1" style="color: var(--vxe-ui-font-color);">核心引擎已更新至 Nuxt 4，效能顯著提升。</p>
             </div>
           </div>
-          <div class="flex items-start gap-3 p-3 bg-green-50 dark:bg-green-900/20 border border-green-100 dark:border-green-800 rounded">
-            <i class="vxe-icon-success-circle text-green-500 mt-1" />
+          <div class="flex items-start gap-3 p-3 border rounded" style="background-color: var(--vxe-ui-status-success-tinge-color); border-color: var(--vxe-ui-status-success-lighten-color);">
+            <i class="vxe-icon-success-circle mt-1 text-lg" style="color: var(--vxe-ui-status-success-color);" />
             <div>
-              <p class="font-medium text-green-900 dark:text-green-100">安全性檢查完成</p>
-              <p class="text-sm text-green-800/80 dark:text-green-200/80">所有組件已通過安全性掃描。</p>
+              <p class="font-bold" style="color: var(--vxe-ui-status-success-color);">安全性檢查完成</p>
+              <p class="text-sm mt-1" style="color: var(--vxe-ui-font-color);">所有組件已通過安全性掃描。</p>
             </div>
           </div>
         </div>

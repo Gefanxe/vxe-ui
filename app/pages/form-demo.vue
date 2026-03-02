@@ -196,7 +196,7 @@ useHead({
   border-color: var(--custom-border-color, var(--vxe-ui-input-border-color));
 }
 .custom-card {
-  background-color: var(--custom-aside-bg, var(--vxe-ui-layout-background-color, #fff));
+  background-color: var(--custom-card-bg, var(--vxe-ui-layout-background-color, #fff));
 }
 .custom-text {
   color: var(--vxe-ui-font-color);

@@ -493,9 +493,20 @@ html[data-vxe-ui-theme="theme-cathay"] {
   /*custom layout overrides for feeling*/
   --custom-header-bg: #05994d;
   --custom-header-text: #ffffff;
-  --custom-aside-bg: #ffffff;
-  --custom-body-bg: #f3f4f6; /* 全局背景給予淡淡的淺灰，降低眩光 */
-  --custom-border-color: #e2e8f0;
+  --custom-aside-bg: #1f2937; /* 深灰藍色側欄，與淺灰色 body 產生明顯段落區隔 */
+  --custom-body-bg: #e5e7eb; /* 加深底灰，確保純白的卡片與表單能「浮」出來 */
+  --custom-border-color: #d1d5db;
+
+  /* 深色側邊欄需要強制覆蓋字體顏色，避免字體看不見 */
+  .custom-aside {
+    --vxe-ui-font-color: #d1d5db;
+    --vxe-ui-menu-item-hover-color: #ffffff;
+    --vxe-ui-font-primary-color: #ffffff;
+    --vxe-ui-font-primary-tinge-color: #05994d;
+    --vxe-ui-base-active-background-color: #05994d;
+    --vxe-ui-base-hover-background-color: rgba(255, 255, 255, 0.1);
+    --custom-border-color: #374151; /* 側邊欄專屬深色邊框 */
+  }
 
   /* 強制聚焦 (Focus) 增強 CSS，解決表格/表單打單聚焦不明顯的問題 */
   .vxe-input--inner:focus,
@@ -506,8 +517,11 @@ html[data-vxe-ui-theme="theme-cathay"] {
   .vxe-textarea.is--active .vxe-textarea--inner,
   .vxe-select.is--active .vxe-input--inner {
     border-color: #05994d !important;
-    box-shadow: 0 0 0 3px rgba(5, 153, 77, 0.25) !important;
-    background-color: #fafffb !important;
+    border-width: 2px !important;
+    box-shadow: 0 0 0 4px rgba(5, 153, 77, 0.4) !important;
+    background-color: #e6f7eb !important;
+    color: #000000 !important;
+    font-weight: 500 !important;
   }
 }
 
